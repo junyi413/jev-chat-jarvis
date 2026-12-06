@@ -12,7 +12,7 @@
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS-lightgrey?style=flat-square)](#download--installation)
 [![License](https://img.shields.io/github/license/jev-chat/jev-chat-jarvis?style=flat-square)](../LICENSE)
 
-### 🌐 Official website: **[chatjevs.com](https://chatjevs.com)**
+### 🌐 Official website: **[神☯机▪SHENJI][JEV聊天助手](https://jev-chat-assistant.app.workbuddy.host/?sharecode=F5OLMAJWYQ&lang=zh#read)**
 
 English | [简体中文](README.zh-CN.md) | [Tiếng Việt](README.vi.md) | [Releases](https://github.com/jev-chat/jev-chat-jarvis/releases)
 
